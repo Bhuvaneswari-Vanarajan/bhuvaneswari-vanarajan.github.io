@@ -1,29 +1,34 @@
 # Bhuvaneswari Vanarajan — GitHub Pages Portfolio
 
-A responsive, single-page portfolio for GitHub Pages. It combines a professional quality-engineering profile with a German-language learning journey.
+Premium dark-theme responsive portfolio with employment history, six client/project summaries, technical skills, education, languages, German learning journey, and interests.
 
-## Publish it
+## Update your GitHub Pages site
 
-1. Sign in to GitHub as **Bhuvaneswari-Vanarajan**.
-2. Create a **public** repository named exactly:
-   `Bhuvaneswari-Vanarajan.github.io`
-3. Upload the contents of this folder (not the enclosing folder) to the repository root. `index.html` must be at the root.
-4. In the repository, open **Settings → Pages**.
-5. Under **Build and deployment**, select **Deploy from a branch**, choose `main` and `/ (root)`, then Save.
-6. Wait for GitHub Pages to publish. Your site address will be:
-   https://bhuvaneswari-vanarajan.github.io/
+1. Extract this ZIP.
+2. Open your existing repository: `Bhuvaneswari-Vanarajan.github.io`.
+3. Upload `index.html`, `README.md`, and the `assets` folder from the extracted package to the repository root.
+4. Commit the changes to `main`. If GitHub asks whether to replace existing files, confirm.
+5. Wait for GitHub Pages to redeploy, then refresh `https://bhuvaneswari-vanarajan.github.io/`.
 
-## Personalise before or after publishing
+Do not upload the ZIP itself. `index.html` must be at the repository root.
 
-- Replace the LinkedIn placeholder URL in `index.html` with your actual public LinkedIn profile URL.
-- Optionally add a public contact email link in the contact section.
-- Review the wording of the experience and skills sections so every statement matches your preferred public profile.
-- To add a profile photo, place an image in `assets/images/` and update the profile graphic in `index.html`.
+## Before publishing — please review
+
+- Confirm that the client/project names (Absa Bank, MeRLIN, Amanda, Affinion, Guardian, Direct Billing and Payments) may be disclosed publicly under your employment and client confidentiality obligations. If unsure, anonymise the client names and project details.
+- Review all job titles, dates, project descriptions, and tool lists for accuracy.
+- The employment dates are shown exactly as provided; no missing employment periods have been filled in.
+- Replace the LinkedIn placeholder URL in `index.html` with your actual public profile URL.
+- Add an email address only if you want it publicly visible.
+- German is listed as currently learning B2, based on the supplied profile details. Add proficiency levels for Hindi, English, and Tamil only if you wish.
 
 ## Files
 
-- `index.html` — page content and semantic structure
-- `assets/css/styles.css` — responsive dark theme and layout
-- `assets/js/main.js` — mobile navigation and current-year footer
+- `index.html` — all portfolio content
+- `assets/css/styles.css` — styling and responsive layout
+- `assets/js/main.js` — mobile navigation and footer year
 
-No build step, framework, backend, or package installation is required. Google Fonts are loaded from Google Fonts; system sans-serif fallbacks are provided.
+No build step or package installation is needed.
+
+
+## Downloadable CV
+The home page includes a Download CV button. The PDF is stored at `assets/cv/Bhuvaneswari_Vanarajan_CV.pdf`. Review the PDF and update it whenever your profile changes.
